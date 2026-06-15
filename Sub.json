@@ -1,0 +1,94 @@
+{
+  "outbounds": [
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "91.107.182.124",
+      "server_port": 82
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "144.202.14.153",
+      "server_port": 50000
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "191.40.5.0",
+      "server_port": 8888
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "217.154.155.115",
+      "server_port": 8080
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "185.161.251.195",
+      "server_port": 3128
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "91.107.172.30",
+      "server_port": 82
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "91.107.168.255",
+      "server_port": 82
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "79.137.205.130",
+      "server_port": 7443
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "45.88.174.195",
+      "server_port": 8080
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "194.186.33.7",
+      "server_port": 8080
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "185.11.134.227",
+      "server_port": 8443
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽 (868)",
+      "server": "51.250.86.201",
+      "server_port": 2080
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "147.45.76.207",
+      "server_port": 3128
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "147.161.246.34",
+      "server_port": 8800
+    },
+    {
+      "type": "http",
+      "tag": "☬SHЄN™🪽",
+      "server": "95.3.69.222",
+      "server_port": 8080
+    }
+  ]
+}
