@@ -1,94 +1,187 @@
 {
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "cloudflare",
+        "address": "https://1.1.1.1/dns-query",
+        "detour": "direct"
+      },
+      {
+        "tag": "local",
+        "address": "223.5.5.5",
+        "detour": "direct"
+      }
+    ],
+    "rules": [
+      {
+        "outbound": "any",
+        "server": "local"
+      }
+    ],
+    "strategy": "prefer_ipv4"
+  },
+  "inbounds": [
+    {
+      "type": "tun",
+      "tag": "tun-in",
+      "interface_name": "sing0",
+      "inet4_address": "172.19.0.1/30",
+      "auto_route": true,
+      "strict_route": true,
+      "stack": "mixed",
+      "sniff": true
+    }
+  ],
   "outbounds": [
     {
+      "type": "urltest",
+      "tag": "AUTO",
+      "outbounds": [
+        "☬SHЄN™🪽 (91.107.182.124:82)",
+        "☬SHЄN™🪽 (144.202.14.153:50000)",
+        "☬SHЄN™🪽 (191.40.5.0:8888)",
+        "☬SHЄN™🪽 (217.154.155.115:8080)",
+        "☬SHЄN™🪽 (185.161.251.195:3128)",
+        "☬SHЄN™🪽 (91.107.172.30:82)",
+        "☬SHЄN™🪽 (91.107.168.255:82)",
+        "☬SHЄN™🪽 (79.137.205.130:7443)",
+        "☬SHЄN™🪽 (45.88.174.195:8080)",
+        "☬SHЄN™🪽 (194.186.33.7:8080)",
+        "☬SHЄN™🪽 (185.11.134.227:8443)",
+        "☬SHЄN™🪽 (868) (51.250.86.201:2080)",
+        "☬SHЄN™🪽 (147.45.76.207:3128)",
+        "☬SHЄN™🪽 (147.161.246.34:8800)",
+        "☬SHЄN™🪽 (95.3.69.222:8080)",
+        "DIRECT"
+      ],
+      "url": "http://www.gstatic.com/generate_204",
+      "interval": "5m",
+      "tolerance": 50,
+      "interrupt_exist_connections": false
+    },
+    {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (91.107.182.124:82)",
       "server": "91.107.182.124",
       "server_port": 82
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (144.202.14.153:50000)",
       "server": "144.202.14.153",
       "server_port": 50000
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (191.40.5.0:8888)",
       "server": "191.40.5.0",
       "server_port": 8888
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (217.154.155.115:8080)",
       "server": "217.154.155.115",
       "server_port": 8080
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (185.161.251.195:3128)",
       "server": "185.161.251.195",
       "server_port": 3128
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (91.107.172.30:82)",
       "server": "91.107.172.30",
       "server_port": 82
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (91.107.168.255:82)",
       "server": "91.107.168.255",
       "server_port": 82
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (79.137.205.130:7443)",
       "server": "79.137.205.130",
       "server_port": 7443
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (45.88.174.195:8080)",
       "server": "45.88.174.195",
       "server_port": 8080
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (194.186.33.7:8080)",
       "server": "194.186.33.7",
       "server_port": 8080
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (185.11.134.227:8443)",
       "server": "185.11.134.227",
       "server_port": 8443
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽 (868)",
+      "tag": "☬SHЄN™🪽 (868) (51.250.86.201:2080)",
       "server": "51.250.86.201",
       "server_port": 2080
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (147.45.76.207:3128)",
       "server": "147.45.76.207",
       "server_port": 3128
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (147.161.246.34:8800)",
       "server": "147.161.246.34",
       "server_port": 8800
     },
     {
       "type": "http",
-      "tag": "☬SHЄN™🪽",
+      "tag": "☬SHЄN™🪽 (95.3.69.222:8080)",
       "server": "95.3.69.222",
       "server_port": 8080
+    },
+    {
+      "type": "direct",
+      "tag": "DIRECT"
+    },
+    {
+      "type": "block",
+      "tag": "BLOCK"
     }
-  ]
+  ],
+  "route": {
+    "rules": [
+      {
+        "protocol": "dns",
+        "outbound": "DIRECT"
+      },
+      {
+        "ip_is_private": true,
+        "outbound": "DIRECT"
+      },
+      {
+        "domain_suffix": "ir",
+        "outbound": "DIRECT"
+      },
+      {
+        "geoip": ["ir", "cn"],
+        "outbound": "DIRECT"
+      }
+    ],
+    "final": "AUTO",
+    "auto_detect_interface": true
+  }
 }
